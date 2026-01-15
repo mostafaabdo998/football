@@ -1,0 +1,7 @@
+{
+  "name": "القناص الرياضي - Al-Qannas Al-Riyadi",
+  "description": "منصة إخبارية رياضية متطورة تدعم اللغة العربية بالكامل مع لوحة تحكم شاملة وتحسينات محركات البحث.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
